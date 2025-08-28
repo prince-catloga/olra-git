@@ -1,0 +1,21 @@
+== Changelog ==
+
+
+= 1.0.3 - 2024-07-10 =
+* Tweak: Increase timeout in requests.
+* Tweak: Improved importer for different servers.
+* Tweak: Added cached to import revslider.
+* Tweak: Added tribe-events templates import.
+* Bug Fix: Fixed deprecation PHP syntax.
+
+
+= 1.0.2 - 2024-06-25 =
+* Bug Fix: Fixed license activation.
+
+
+= 1.0.1 - 2024-05-20 =
+* Bug Fix: Fixed deprecations for php 8.2.
+
+
+= 1.0.0 - 2021-09-06 =
+* Release

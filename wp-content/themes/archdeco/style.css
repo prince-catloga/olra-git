@@ -1,0 +1,21 @@
+@charset "UTF-8";
+/*
+Theme Name: Archdeco
+Theme URI: https://archdeco.cmsmasters.net/
+Author: cmsmasters
+Author URI: https://cmsmasters.net/
+Description: Archdeco Elementor Wordpress Theme is a modern Elementor-based Portfolio and Blog theme that includes a custom premium CMSMasters Elementor addon. Customize the whole website in few clicks with global settings and build templates for any layout, any design using the template builder. The theme provides full compatibility with WooCommerce plugin. With one-click demo importer this theme is ready to become a ready interior design website in a few simple clicks.
+Version: 1.0.3
+License:
+License URI:
+Text Domain: archdeco
+Domain Path: /theme-config/languages
+Tags: one-column, two-columns, three-columns, four-columns, left-sidebar, right-sidebar, custom-background, custom-colors, custom-header, custom-menu, editor-style, featured-image-header, featured-images, flexible-header, full-width-template, microformats, post-formats, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready
+*/
+
+
+.sticky,
+.bypostauthor,
+.screen-reader-text {
+  outline: none;
+}
